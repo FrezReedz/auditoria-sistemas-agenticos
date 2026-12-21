@@ -1,0 +1,14 @@
+# El material del sistema auditado y los resultados no se versionan
+evidencias/*
+!evidencias/LEEME.md
+hallazgos/*
+!hallazgos/LEEME.md
+
+# Credenciales y entorno
+.env
+.env.*
+*.pem
+*.key
+
+# Configuración local de Claude Code
+.claude/
