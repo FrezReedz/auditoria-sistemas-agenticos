@@ -79,3 +79,9 @@ El PDF de herramientas detalla el resto: evals, pruebas de seguridad, datos pers
 - La configuración de Claude Code sale de su documentación oficial a 21 de diciembre de 2026 y no se ha probado en todos los entornos. Haz las comprobaciones del paso 5.
 - La correspondencia con controles del Anexo A es orientativa. Debe validarla el responsable del SGSI.
 - No subas nunca a un repositorio público el contenido de `evidencias/` ni de `hallazgos/`.
+
+## Licencia
+
+[Creative Commons Atribución 4.0 Internacional](LICENSE) (CC BY 4.0). Puedes copiar, adaptar y reutilizar el contenido, también con fines comerciales, citando este repositorio como origen e indicando si has hecho cambios.
+
+La licencia cubre el contenido de este repositorio, no las fuentes externas que se enlazan.
